@@ -1,0 +1,51 @@
+[
+    {
+        "crop_id": "C001",
+        "category": "Seeds",
+        "date": "05-11-2026",
+        "amount": 4000.0,
+        "fertilizer_kg": 0
+    },
+    {
+        "crop_id": "C001",
+        "category": "Fertilizers",
+        "date": "18-11-2026",
+        "amount": 6000.0,
+        "fertilizer_kg": 60.0
+    },
+    {
+        "crop_id": "C002",
+        "category": "Labour",
+        "date": "12-07-2026",
+        "amount": 10000.0,
+        "fertilizer_kg": 0
+    },
+    {
+        "crop_id": "C002",
+        "category": "Fertilizers",
+        "date": "25-07-2026",
+        "amount": 7000.0,
+        "fertilizer_kg": 80.0
+    },
+    {
+        "crop_id": "C003",
+        "category": "Seeds",
+        "date": "20-06-2026",
+        "amount": 3000.0,
+        "fertilizer_kg": 0
+    },
+    {
+        "crop_id": "C004",
+        "category": "Pesticides",
+        "date": "15-03-2026",
+        "amount": 2500.0,
+        "fertilizer_kg": 0
+    },
+    {
+        "crop_id": "C005",
+        "category": "Fertilizers",
+        "date": "22-11-2026",
+        "amount": 2000.0,
+        "fertilizer_kg": 25.0
+    }
+]

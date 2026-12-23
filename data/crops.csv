@@ -1,0 +1,6 @@
+crop_id,crop_name,season,land_area,expected_yield,actual_yield,selling_price_per_kg
+C001,Wheat,Rabi,5.0,2000.0,2200.0,25.0
+C002,Rice,Kharif,4.0,2500.0,2400.0,30.0
+C003,Maize,Kharif,3.0,1500.0,1650.0,20.0
+C004,Watermelon,Zaid,2.0,3000.0,2800.0,15.0
+C005,Mustard,Rabi,2.5,900.0,950.0,55.0

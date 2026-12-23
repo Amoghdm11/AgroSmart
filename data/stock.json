@@ -1,0 +1,90 @@
+{
+    "inputs": {
+        "F001": {
+            "name": "Urea",
+            "type": "fertilizer",
+            "unit": "kg",
+            "quantity": 45.0,
+            "reorder": 50.0
+        },
+        "F002": {
+            "name": "Dap Fertilizer",
+            "type": "fertilizer",
+            "unit": "kg",
+            "quantity": 120.0,
+            "reorder": 40.0
+        },
+        "S001": {
+            "name": "Wheat Seed",
+            "type": "seed",
+            "unit": "kg",
+            "quantity": 15.0,
+            "reorder": 30.0
+        },
+        "P001": {
+            "name": "Neem Spray",
+            "type": "pesticide",
+            "unit": "litre",
+            "quantity": 15.0,
+            "reorder": 5.0
+        },
+        "C54": {
+            "name": "Tomato",
+            "type": "seed",
+            "unit": "100",
+            "quantity": 5.0,
+            "reorder": 50.0
+        }
+    },
+    "usage": [
+        {
+            "crop_id": "C001",
+            "season": "Rabi",
+            "item_id": "S001",
+            "date": "05-11-2026",
+            "quantity": 50.0
+        },
+        {
+            "crop_id": "C001",
+            "season": "Rabi",
+            "item_id": "F001",
+            "date": "18-11-2026",
+            "quantity": 60.0
+        },
+        {
+            "crop_id": "C002",
+            "season": "Kharif",
+            "item_id": "F001",
+            "date": "25-07-2026",
+            "quantity": 80.0
+        },
+        {
+            "crop_id": "C003",
+            "season": "Kharif",
+            "item_id": "F002",
+            "date": "22-06-2026",
+            "quantity": 30.0
+        },
+        {
+            "crop_id": "C004",
+            "season": "Zaid",
+            "item_id": "P001",
+            "date": "15-03-2026",
+            "quantity": 4.0
+        },
+        {
+            "crop_id": "C005",
+            "season": "Rabi",
+            "item_id": "F002",
+            "date": "22-11-2026",
+            "quantity": 25.0
+        },
+        {
+            "crop_id": "C001",
+            "season": "Rabi",
+            "item_id": "S001",
+            "date": "23-12-2026",
+            "quantity": 10.0
+        }
+    ]
+}
