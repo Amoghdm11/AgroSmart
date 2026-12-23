@@ -9,7 +9,6 @@
 - `5.py` — Section E: Farm Input Stock Management
 - `data/` — Saved CSV & JSON records (`crops.csv`, `expenses.json`, `stock.json`)
 - `reports/` — Generated reports (`profit_loss.csv`, `agrismart_report.txt`)
-- `backups/` — Original backups of `1.py`–`5.py`
 
 ## How to Run
 ```bash
